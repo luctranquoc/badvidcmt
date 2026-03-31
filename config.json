@@ -1,0 +1,7 @@
+{
+  "motion_threshold": 5000000,
+  "cooldown": 2.0,
+  "camera_index": 0,
+  "openai_key": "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",
+  "eleven_key": "sk_58a4cf8d2ddaa4e7da5687e5dd5801e27256fd9fd9ba1e4a"
+}
